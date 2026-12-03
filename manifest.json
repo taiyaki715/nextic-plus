@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "勤怠 過不足表示",
+  "version": "1.0.0",
+  "description": "タイムレコード画面に、今月の所定時間と労働時間の差を表示します。",
+  "content_scripts": [
+    {
+      "matches": ["https://ic.next-cloud.jp/web/*/attend*"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}

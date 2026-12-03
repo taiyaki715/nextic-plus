@@ -1,0 +1,16 @@
+/* 集計データに足した行。マウスを乗せると説明が出ることを示す。 */
+.statics tr.adb-row {
+  cursor: help;
+}
+
+/* 足りないときは赤 */
+.statics tr.adb-row td.adb-short {
+  color: #c9302c;
+  font-weight: bold;
+}
+
+/* 足りているときは緑 */
+.statics tr.adb-row td.adb-over {
+  color: #2b8a4b;
+  font-weight: bold;
+}
