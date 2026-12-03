@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "勤怠 過不足表示",
+  "name": "ネクストIC Plus",
   "version": "1.0.0",
-  "description": "タイムレコード画面に、今月の所定時間と労働時間の差を表示します。",
+  "description": "ネクストICカードのタイムレコード画面に、便利な機能を足します。",
   "content_scripts": [
     {
       "matches": ["https://ic.next-cloud.jp/web/*/attend*"],

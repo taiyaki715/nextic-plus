@@ -2,7 +2,7 @@
 (() => {
   'use strict';
 
-  const ROW_CLASS = 'adb-row';
+  const ROW_CLASS = 'nip-row';
   const TABLE_SELECTOR = '#result-area table.table-wide';
   const SUMMARY_ROW_SELECTOR = '#result-area div.statics tr';
 
@@ -91,8 +91,8 @@
     return { diff, remainingDays, perDayNeeded, elapsedDays, paceTarget, pace };
   }
 
-  // 色分け用のクラス名。不足は adb-short（赤）、足りているときは adb-over（緑）。
-  const toneOf = (min) => (min < 0 ? 'adb-short' : 'adb-over');
+  // 色分け用のクラス名。不足は nip-short（赤）、足りているときは nip-over（緑）。
+  const toneOf = (min) => (min < 0 ? 'nip-short' : 'nip-over');
 
   // 足す行の一覧を作る。1行は [見出し, 値, 色分けのクラス, マウスを乗せたときの説明]。
   function buildRows(r) {
@@ -114,7 +114,7 @@
       rows.push(
         r.perDayNeeded !== null
           ? ['1日あたり必要', formatMinutes(r.perDayNeeded), '', '不足時間 ÷ 残り所定日（1分未満は切り上げ）']
-          : ['1日あたり必要', '到達済み', 'adb-over', '所定時間に届いています']
+          : ['1日あたり必要', '到達済み', 'nip-over', '所定時間に届いています']
       );
     }
     if (r.pace !== null) {
